@@ -18,7 +18,12 @@ Keywords - team effectiveness, antecedents, computational literature review, Kar
   Concepts: these are the new concepts found by the AI Agent as it processes every additional research paper. It is possible that there can be none, one, or more than one new concept found in each new paper processed. 
   Summary: Each research paper is summarized. 
   Cross-Referencing: Each concept is cross-referenced with other concepts found in other papers that are added to the collection of papers. Moreover, each paper cross-references concepts found in other papers, enabling the identification of papers with similar concepts. 
-  The graph view feature of the application can be used to depict the network of concepts. 
+  The graph view feature of the application can be used to depict the network of concepts.
+
+## Results
+The network looks like: 
+<img width="1042" height="876" alt="Screenshot 2026-12-06 112734" src="https://github.com/user-attachments/assets/3577b6d1-8e3c-44c3-9b23-24d68f9b51d0" />
+
 
 
 
