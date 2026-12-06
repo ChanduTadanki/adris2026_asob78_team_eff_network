@@ -1,0 +1,24 @@
+---
+type: summary
+---
+
+**Citation:** Stewart, K. J., & Gosain, S. (2006). The impact of ideology on effectiveness in open source software development teams. *MIS Quarterly, 30*(2), 291-314.
+
+**Research question/purpose:** How does an open source software (OSS) development team's adherence to the norms, beliefs, and values of the broader OSS community ideology affect team effectiveness (input — attracting/retaining developers — and output — task completion), and what role do trust and communication quality play as intervening mechanisms?
+
+**Theoretical framework:** Trice & Beyer's (1993) definition of ideology as "shared, relatively coherently interrelated sets of emotionally charged beliefs, values, and norms." Clan control theory (Ouchi, Barker) explains how shared understandings substitute for formal hierarchical controls in settings — like OSS — where behavior is hard to observe. McAllister's (1995) affective/cognitive trust distinction and social-identity theory (group identification) explain how ideology translates into behavior: norms/beliefs/values build cognitive trust (rational competence assessment) and affective trust (emotional group identification), which in turn drive communication quality and team effectiveness.
+
+**Method:** Two-stage empirical study of Sourceforge OSS projects. Stage 1: qualitative interviews with 18 project administrators used to derive Likert items for a 15-tenet OSS ideology framework (5 norms, 6 beliefs mapped to 4, 6 values — organized via socio-political discourse analysis of narratives from figures like Raymond and Stallman). Stage 2: survey of 67 project administrators (from communications/multimedia/utility Sourceforge categories), combined with objective Sourceforge data (team size, task-completion percentage) — analyzed via exploratory factor analysis (revealing 3 higher-order components: norms stayed independent, values split into Collaborative vs. Individual, beliefs split into Process vs. Freedom) and PLS structural equation modeling.
+
+**Key findings:** Adherence to OSS ideology mattered, but different components affected effectiveness through different, sometimes opposing, paths. Affective trust was the primary driver of input effectiveness (team size and effort) — but only Collaborative Values and the Forking Norm (not Named Credit or Distribution norms) fed affective trust; the Forking Norm's effect is explained as a "barrier to exit" that strengthens group identification. Cognitive trust was driven by Process Beliefs and Collaborative Values but had *no* direct effect on team size/effort — it worked only indirectly, through affective trust, suggesting reputation/utility motivations alone don't drive participation without accompanying positive group feeling. Freedom Beliefs (belief that free software is inherently better) had *only negative* effects — reducing communication quality, cognitive trust, and (via those paths) team effort, plausibly because strongly ideological "true believers" spread their engagement across many projects rather than committing to one. Collaborative Values and the Forking Norm also showed a "consensus-building cost": while they boosted affective trust and communication quality, they *directly reduced* task completion — teams valuing consensus and tolerating forking apparently spend more time reaching agreement before closing tasks. Team size had no effect on task completion at all, contradicting the assumption that bigger contributor pools mechanically improve output.
+
+**Key figures:**
+
+![Figure 2: Structural Model](assets/2026-07-16d_Ideology_SW_Dev_Stewart2006_P376_fig2.png)
+*PLS path diagram showing the three OSS ideology component clusters (Values: Collaborative/Individual; Norms: Distribution/Forking/Named Credit; Beliefs: Process/Freedom) feeding into Communication Quality, Affective Trust, and Cognitive Trust, which in turn predict Output-Task Completion and Input (Team Size, Team Effort), with standardized path coefficients.*
+
+**Limitations:** Cross-sectional design cannot establish causal direction (though the authors argue reverse causality is unlikely since ideology exposure typically precedes team membership). Single-item measures per ideology tenet (to keep survey length manageable) limit measurement precision. Project administrators served as key informants rather than the full team, risking an upwardly-biased view of trust/effectiveness. Sample limited to Sourceforge-hosted projects using a standardized toolset, which may not generalize to OSS projects on other platforms or with different technical infrastructures.
+
+**Relevance to my research:**
+
+**Feeds into:** [[OSS_Ideology|OSS Ideology]] (new concept note); adds a virtual/open-source-specific antecedent pathway to [[Team_Trust|Team Trust]] (distinguishing cognitive vs. affective trust drivers) and complements [[Global_Virtual_Teams|Global Virtual Teams]] and other virtuality-focused notes in this vault.
