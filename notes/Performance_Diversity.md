@@ -1,0 +1,9 @@
+---
+type: concept
+---
+
+Performance diversity is heterogeneity among team members' *past performance* (operationalized as the standard deviation of members' cumulative GPA in student teams, or analogously as performance-appraisal variance in organizational teams) — a deep-level composition variable distinct from expertise diversity, cognitive-ability diversity, or conscientiousness diversity, since past performance reflects a combination of ability *and* motivation rather than any single trait. [[2026-07-16w_Obscure_Performance_Rubino2014_P394|Rubino, Avery, Volpone, & Ford (2014)]] test whether organizations' common strategy of pairing low performers with high performers to "average out" weak links actually works, or whether it merely delays a reckoning.
+
+The answer is temporal: performance diversity did not directly predict [[Social_Loafing|social loafing]], but the length of time a team stays intact strongly moderated the relationship — diversity only bred loafing (and, through it, lower team satisfaction and lower supervisor-rated performance) in teams that had been together *longer*. In short-lived teams, members apparently mask true performance differences through impression management and short-term motivational gains by low performers, so mixing skill levels looks costless. As teams spend more time together, members accurately identify who the low performers are, come to expect they'll be carried by higher performers, and disengage accordingly — meaning "teaming" only obscures low performance temporarily, not durably.
+
+Source: [[2026-07-16w_Obscure_Performance_Rubino2014_P394|Rubino, C., Avery, D. R., Volpone, S. D., & Ford, L. (2014). Does teaming obscure low performance? Exploring the temporal effects of team performance diversity. Human Performance, 27(5), 416-434.]]

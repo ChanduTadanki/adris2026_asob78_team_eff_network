@@ -1,0 +1,16 @@
+---
+type: concept
+---
+
+Team empowerment is increased task motivation and orientation resulting from team members' collective, self-determined, positive assessments of their organizational tasks (Kirkman & Rosen, 1999) — the team-level analogue of psychological empowerment (meaning, competence, impact, self-determination).
+
+In He, Baruch & Lin (2014), team empowerment is the pivotal mediating mechanism between within-team competition ([[Team_Hypercompetition|hypercompetition]] and [[Team_Development_Competition|development competition]]) and two outcomes, team flexibility and knowledge sharing:
+- For **team flexibility**, empowerment is a **full mediator** — once controlled for, neither hypercompetition nor development competition has any remaining direct effect. Empowerment is the entire mechanism.
+- For **knowledge sharing**, empowerment is only a **partial mediator** — both competition types retain direct effects on knowledge sharing independent of empowerment, since knowledge-hoarding vs. sharing is also driven directly by whether members see their goals as aligned with or opposed to teammates'.
+- [[Team_Collectivism|Team collectivism]] also has a direct positive effect on empowerment, beyond its indirect effect through competition orientation.
+
+This differential mediation strength (full vs. partial, depending on the outcome) is the paper's central empirical nuance — it's not that empowerment is "the" mechanism of within-team competition, but that its explanatory power depends on which team process is being predicted.
+
+Two large meta-analyses meanwhile map team empowerment's own antecedents and consequences at scale. Seibert et al. (2011) establish the individual-level foundation (see [[Psychological_Empowerment|Psychological Empowerment]]) and show team-level relationships are "identically homologous" to individual-level ones. Maynard et al.'s (2012) 79-sample follow-up jointly tests four antecedents via SEM: [[Structural_Empowerment|structural empowerment]], organizational support, and external managerial support all positively predict team empowerment as expected, but **team competencies flips to a significant negative effect** once tested jointly (β = -.17) — teams of more skilled, more tenured members appear *less* receptive to empowerment initiatives, even though team competencies also has an independent *positive* direct effect on performance and affective reactions (a "double-edged sword" pattern also found for structural empowerment, but with the signs reversed).
+
+Source: [[2026-07-14e_Within_team_competition_He2014_P327|He, H., Baruch, Y., & Lin, C.-P. (2014). Modeling team knowledge sharing and team flexibility: The role of within-team competition. Human Relations, 67(8), 947-978.]]; [[2026-07-14v_Psych_Team_Empower_Sielbert2011_P343-1|Seibert, S. E., Wang, G., & Courtright, S. H. (2011). Antecedents and consequences of psychological and team empowerment in organizations: A meta-analytic review. Journal of Applied Psychology, 96(5), 981-1003.]]; [[2026-07-14u_Psych_Empower_Maynard2012_P343|Maynard, M. T., Mathieu, J. E., Gilson, L. L., O'Boyle, E. H., Jr., & Cigularov, K. P. (2012). Drivers and outcomes of team psychological empowerment: A meta-analytic review and model test. Organizational Psychology Review.]]

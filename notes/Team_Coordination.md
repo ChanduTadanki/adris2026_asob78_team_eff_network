@@ -1,0 +1,11 @@
+---
+type: concept
+---
+
+Team coordination is the use of strategies and behavior patterns that integrate interdependent members' actions, knowledge, and goals toward common objectives — the process that lets a team function as a unitary whole rather than a collection of individuals working at cross purposes (Malone & Crowston, 1994). [[2026-07-16m_Coordination_Rico2011_en_P384|Rico, Sánchez-Manzanares, Gil, Alcover, & Tabernero (2011)]] synthesize the field around a core distinction between **explicit coordination** — planning and communication, used intentionally to manage interdependencies (March & Simon, 1958) — and **implicit coordination**, where team members anticipate teammates' needs and the task's demands and adjust their own behavior dynamically, without any direct communication or advance plan.
+
+Implicit coordination rests on two team-level knowledge structures: **team mental models** (TMMs — stable, shared knowledge about roles and typical strategies) and **team situation models** (TSMs — dynamic, real-time understanding of what's currently happening). The review's multiphasic model predicts that explicit coordination dominates before and after action (planning, then review), while implicit coordination dominates *during* routine action phases — but explicit coordination re-emerges mid-action whenever conditions turn novel or an established plan stops fitting reality, i.e. whenever there's a mismatch between the team's TMM (what should be happening) and its TSM (what is happening). Team longevity, low cognitive/knowledge diversity, high conscientiousness, and task routineness favor implicit coordination; novel tasks, diverse teams, and TMM–TSM mismatches favor explicit coordination.
+
+This offers a useful lens for reading team process research generally: apparent breakdowns in coordination may reflect not a lack of communication per se, but a team correctly *shifting into* explicit mode because implicit coordination's preconditions (shared, accurate, stable knowledge structures) have been violated by a changing task.
+
+Source: [[2026-07-16m_Coordination_Rico2011_en_P384|Rico, R., Sánchez-Manzanares, M., Gil, F., Alcover, C. M., & Tabernero, C. (2011). Coordination processes in work teams. Papeles del Psicólogo, 32(1), 59-68.]]

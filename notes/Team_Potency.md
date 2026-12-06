@@ -1,0 +1,13 @@
+---
+type: concept
+---
+
+Team potency is a team's shared, generalized belief that it can be effective across *any* task or demand it might confront (Guzzo, Yost, Campbell, & Shea, 1993) — explicitly distinguished from [[Collective_Efficacy|Collective Efficacy]], which is task-specific. Potency is a belief about generalized capability; efficacy is a belief about capability on a particular task.
+
+[[2026-07-15a_Servant_Leadership_Hu2011_P348|Hu & Liden (2011)]] show team potency fully mediates the effects of goal clarity and process clarity on team performance and team OCB, and is partially mediated by [[Servant_Leadership|servant leadership]] (whose direct effects on performance/OCB persist even after potency is modeled). Servant leadership also *moderates* the goal/process-clarity → potency relationship: clarity builds potency mainly when a servant-leadership climate is present; absent it, clarity can even relate negatively to potency, suggesting clear goals without supportive leadership can feel like pressure rather than confidence-building structure.
+
+In [[Work_Team_Resilience|Stoverink et al.'s (2020)]] resilience model, team potency is one of four core resilience-resource "constellation" members — but here the relationship to resilience is theorized as **curvilinear (inverted-U)**: moderately high potency drives vigilant epistemic motivation and adversity-detection, but excessive potency breeds complacency, reduces [[Motivated_Information_Processing|epistemic motivation]], and leaves a team blind to disruption cues. [[Team_Interpersonal_Emotion_Regulation|Vasquez et al. (2026)]] and other papers in this literature use "team potency"/"group potency" interchangeably with related constructs like collective confidence (see also Pavez et al. 2021 in the project-team-resilience literature, cited in [[2026-07-15j_Team_Resilience_Sbai2025_P356-1|Sbai & Sossi Alaoui, 2025]]).
+
+Guzzo & Dickson's (1996) review of the group-potency literature (drawing on the same originating Guzzo, Yost, Campbell, & Shea 1993 paper) reports that potency significantly predicts group effectiveness in customer-service and other domains, and explicitly frames potency as a *group-level* motivational construct rather than an aggregation of individual-level motivation — an early statement of the individual/team-level distinction that later papers in this hub (e.g., the empowerment meta-analyses) continue to draw on.
+
+Sources: [[2026-07-15a_Servant_Leadership_Hu2011_P348|Hu & Liden (2011)]]; [[2026-07-15i_Bouncing_Back_Stoverink2020_P356|Stoverink et al. (2020)]]; [[2026-07-16y_Teams_Recent_Research_Guzzo1996_P396|Guzzo & Dickson (1996)]]

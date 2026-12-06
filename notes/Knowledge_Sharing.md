@@ -1,0 +1,13 @@
+---
+type: concept
+---
+
+Knowledge sharing is the interaction between knowledge providers and receivers — team members exchanging task-relevant ideas, information, and experience with each other (Senge, 1997; Nelson & Cooprider, 1996).
+
+Lin & Huang (2020) found knowledge sharing to be the pivotal mediator in a FC-TBL classroom: both [[Perceived_Contributions|Perceived Contributions]] and [[Team_Trust|Team Trust]] feed into it, and it in turn is the strongest driver of [[Team_Effectiveness|Team Effectiveness]] (β = .76) — fully mediating what would otherwise look like direct contributions/trust → effectiveness relationships.
+
+He, Baruch & Lin (2014) studied it from a different angle — as an *outcome* shaped by [[Team_Hypercompetition|Team Hypercompetition]] (inhibits sharing) versus [[Team_Development_Competition|Team Development Competition]] (encourages it), partially through [[Team_Empowerment|Team Empowerment]] and partially through a direct effect independent of empowerment. Read together, these two papers position knowledge sharing as a load-bearing team process that can be reached through very different upstream levers — interpersonal trust/contributions in one context, competitive orientation and empowerment in another — but that consistently pays off in team effectiveness once it's flowing.
+
+[[2026-07-16j_Ind_Team_Char_Anselmann2023_P382|Anselmann, Brouwer, & Mulder (2023)]] add a third lever, this time in nursing teams: knowledge sharing is fed by individual learning activities (β=.48, themselves driven by [[Psychological_Empowerment|psychological empowerment]], β=.61) plus team boundedness and teamwork preference, and is again the pivotal mediator to team effectiveness (β=.59) — individual learning alone did *not* directly predict effectiveness, reinforcing the pattern that knowledge sharing, not the individual-level antecedent itself, is the load-bearing link to team-level outcomes.
+
+Source: [[2026-07-14i_Knowledge_Sharing_Lin2020_P331|Lin, C.-Y., & Huang, C.-K. (2020). Understanding the antecedents of knowledge sharing behaviour and its relationship to team effectiveness and individual learning. Australasian Journal of Educational Technology, 36(2), 89-104.]]; [[2026-07-14e_Within_team_competition_He2014_P327|He, H., Baruch, Y., & Lin, C.-P. (2014). Modeling team knowledge sharing and team flexibility: The role of within-team competition. Human Relations, 67(8), 947-978.]]; [[2026-07-16j_Ind_Team_Char_Anselmann2023_P382|Anselmann, V., Brouwer, J., & Mulder, R. H. (2023). The relationships between perceived individual and team characteristics, individual and team learning activities with effectiveness in nursing teams. Frontiers in Psychology, 14, 1163494.]]

@@ -1,0 +1,9 @@
+---
+type: concept
+---
+
+Interpersonal tie strength is an individual's perceived value of connecting with and relying on another team member — the bridging construct [[2026-07-16t_Social_Dynamics_Bendoly2010_P391|Bendoly, Thomas, & Capra (2010)]] use to link individual traits to group-level outcomes across a genuine three-level (individual → dyad → group) model of project team dynamics. Three individual dispositions predict how much a person values ties to teammates: perceived control (belief that one's own effort drives outcomes), confidence (belief in one's own competence, distinct from control), and conscientiousness (felt obligation to the group) — with control and conscientiousness showing the strongest, most consistent effects across multiple valuation measures (an incentivized bidding experiment, a ranking task, and a subjective scale).
+
+At the dyad level, it is the *joint* valuation held by both members of a pair — not either member's valuation alone — that predicts how much they actually interact, confirming tie-strength valuation as a real behavioral lever rather than just an attitude. At the group level, these individual traits "trickle up" to team performance: aggregated perceived control and conscientiousness (though not confidence) predicted overall team performance, with the effect running through the accumulated pattern of dyadic interactions the team generated. This offers a concrete micro-mechanism for how individual-level psychological traits translate into group-level effectiveness, complementing more macro accounts of [[Team_Coordination|team coordination]] with a bottom-up story of who chooses to talk to whom, and why.
+
+Source: [[2026-07-16t_Social_Dynamics_Bendoly2010_P391|Bendoly, E., Thomas, D., & Capra, M. (2010). Multilevel social dynamics considerations for project management decision makers: Antecedents and implications of group member tie development. Decision Sciences, 41(3), 459-490.]]

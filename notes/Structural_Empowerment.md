@@ -1,0 +1,11 @@
+---
+type: concept
+---
+
+Structural empowerment is the actual, objective transfer of decision-making authority and responsibility from management to a team or individual — scheduling, training, performance appraisal, and similar functions genuinely handed over — as distinct from [[Psychological_Empowerment|psychological empowerment]], which is the subjective *belief* that one holds this authority (Menon, 2001; Spreitzer, 1996).
+
+Both Seibert et al. (2011) and Maynard et al. (2012) position structural empowerment as the most proximal antecedent of psychological/[[Team_Empowerment|team]] empowerment: giving people (or teams) real discretion over their work is expected to translate into felt meaning, self-determination, competence, and impact. Maynard et al.'s team-level SEM finds this relationship holds (β = .29) but is *not* fully mediated — structural empowerment also has a direct positive effect on team performance, and a curious marginal *negative* direct effect on team members' affective reactions once psychological empowerment is accounted for. The authors interpret this as a "double-edged sword": empowering structural changes generate the psychological benefits associated with empowerment, but the change itself (new responsibilities, altered routines) can also be unsettling to members independent of how empowered they come to feel — echoing broader change-resistance literature.
+
+This antecedent/state distinction is the direct organizational-behavior parallel to the sociostructural-vs-psychological empowerment debate that runs through the whole empowerment literature in this vault (see [[Team_Empowerment|Team Empowerment]], [[Psychological_Empowerment|Psychological Empowerment]]).
+
+Source: [[2026-07-14u_Psych_Empower_Maynard2012_P343|Maynard, M. T., Mathieu, J. E., Gilson, L. L., O'Boyle, E. H., Jr., & Cigularov, K. P. (2012). Drivers and outcomes of team psychological empowerment: A meta-analytic review and model test. Organizational Psychology Review.]]; [[2026-07-14v_Psych_Team_Empower_Sielbert2011_P343-1|Seibert, S. E., Wang, G., & Courtright, S. H. (2011). Antecedents and consequences of psychological and team empowerment in organizations: A meta-analytic review. Journal of Applied Psychology, 96(5), 981-1003.]]

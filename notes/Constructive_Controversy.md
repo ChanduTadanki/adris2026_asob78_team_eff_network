@@ -1,0 +1,9 @@
+---
+type: concept
+---
+
+Constructive controversy is the open-minded discussion of opposing views — team members directly and openly airing disagreement, taking each other's perspective, and integrating conflicting positions into a mutually beneficial solution (Tjosvold, 1998). It is distinct from [[Conflict_Management|Conflict Management]] in that it is a positive process to be *cultivated*, not a problem to be prevented or resolved — the underlying assumption is that teams which surface and work through genuine disagreement outperform those that avoid it.
+
+[[2026-07-16s_Cooperative_Goals_Wang2010_P390|Wang, Chen, Tjosvold, & Shi (2010)]] test its antecedents in a strongly conflict-avoidant cultural setting (a call center in Guizhou, Southwest China), finding that cooperative goals (team members believing their individual goals are mutually reinforcing) robustly predict constructive controversy even where direct disagreement is culturally discouraged — confirming Deutsch's cooperation-competition theory travels across cultures. Team personality composition matters too, but in an interactive way: agreeableness diversity (having a mix of highly agreeable and less agreeable members) predicts more constructive controversy, but only when the team's *average* agreeableness is high. High average agreeableness apparently creates the trust and psychological safety needed for a few less-agreeable "stimulator" members to challenge ideas productively rather than simply causing friction — a team of all highly agreeable members, by contrast, tends toward premature consensus and avoids genuine debate.
+
+Source: [[2026-07-16s_Cooperative_Goals_Wang2010_P390|Wang, Z., Chen, Y.-f. N., Tjosvold, D., & Shi, K. (2010). Cooperative goals and team agreeableness composition for constructive controversy in China. Asia Pacific Journal of Management, 27(1), 139-153.]]
