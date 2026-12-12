@@ -15,10 +15,10 @@ Keywords - team effectiveness, antecedents, computational literature review, Kar
 2. Tools: We used Claude Desktop (https://claude.com/download) for creating the AI Agent.
 3. Actions: As one introduces a new source document (in this case, a research paper), this AI Agent processes the research paper, summarizes it, extracts key concepts, and cross-references the concepts found in earlier papers. As an output, the AI Agent creates markdown (.md) files for each document (research paper) uploaded. The AI Agent also computes the cross-reference metrics and produces the output in a dashboard.  
 4. Tools: We used Obsidian, a note-taking app (see: https://obsidian.md/), to access these markdown files with the following content:
-  Concepts: these are the new concepts found by the AI Agent as it processes every additional research paper. It is possible that there can be none, one, or more than one new concept found in each new paper processed. 
-  Summary: Each research paper is summarized. 
-  Cross-Referencing: Each concept is cross-referenced with other concepts found in other papers that are added to the collection of papers. Moreover, each paper cross-references concepts found in other papers, enabling the identification of papers with similar concepts. 
-  The graph view feature of the application can be used to depict the network of concepts.
+  1. Concepts: these are the new concepts found by the AI Agent as it processes every additional research paper. It is possible that there can be none, one, or more than one new concept found in each new paper processed. 
+  2. Summary: Each research paper is summarized. 
+  3. Cross-Referencing: Each concept is cross-referenced with other concepts found in other papers that are added to the collection of papers. Moreover, each paper cross-references concepts found in other papers, enabling the identification of papers with similar concepts.
+5. The graph view feature of the application can be used to depict the network of concepts.
 
 ## Results
 The network looks like: 
